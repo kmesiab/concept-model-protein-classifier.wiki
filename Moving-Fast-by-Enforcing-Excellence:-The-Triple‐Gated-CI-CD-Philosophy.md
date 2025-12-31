@@ -12,6 +12,8 @@ We reject this false dichotomy. Instead, we built a system that **enforces excel
 
 ## The Triple-Gated Pipeline
 
+<img width="736" height="309" alt="image" src="https://github.com/user-attachments/assets/08359914-9d19-403a-9a99-2654f71ebb1d" />
+
 Our CI/CD pipeline implements three sequential gates that MUST pass before any infrastructure changes can be merged:
 
 ### 🚦 Gate 1: Code Quality (TFLint)
@@ -67,6 +69,8 @@ Our CI/CD pipeline implements three sequential gates that MUST pass before any i
 - If API key not configured: Shows manual cost estimates for reference
 - Cost optimization happens in PR review, not production
 
+<img width="461" height="379" alt="image" src="https://github.com/user-attachments/assets/de9d665e-9e13-4013-ae7e-181c61a63203" />
+
 ---
 
 ## The Philosophy: Speed Through Safety
@@ -86,6 +90,8 @@ Issues caught automatically → Fix immediately → Gates pass →
 Merge with confidence
 ```
 **Timeline**: Same day, often within hours
+
+<img width="442" height="734" alt="image" src="https://github.com/user-attachments/assets/01694ba4-f969-4959-ab60-f3ccfead5fc1" />
 
 ### The Key Insight
 

@@ -275,13 +275,5 @@ This is what **"10x engineering"** actually looks like - using automation to mul
 
 ---
 
-## Further Reading
-
-- [Terraform Validation Pipeline Documentation](../docs/TERRAFORM_VALIDATION.md)
-- [AWS Deployment Guide](../docs/AWS_DEPLOYMENT.md)  
-- [Infrastructure as Code Best Practices](../terraform/README.md)
-
----
-
 *Last updated: December 30, 2025*  
 *Status: Active and battle-tested in production*

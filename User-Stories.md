@@ -4,7 +4,7 @@ _Created with Wisary_
 
 ## Overview
 
-The Protein Classifier ML Pipeline is a cloud-based API service designed to rapidly and accurately predict intrinsically disordered regions (IDRs) within protein sequences. Its primary goal is to empower bioinformatics researchers, developers, and structural biology teams to analyze millions of protein sequences at scale without requiring ML expertise or GPU resources.
+The Protein Classifier ML Pipeline is a cloud-based API service designed to rapidly and accurately predict intrinsically disordered regions (IDRs) within protein sequences. Its primary goal is to empower bioinformatics researchers, developers, and structural biology teams to analyze millions of protein sequences at scale without requiring ML exp**Status:** Free tier quotas definedertise or GPU resources.
 
 ### Key Features
 
@@ -296,3 +296,13 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 - Documentation and integration
 - Key management and quotas
 - Monitoring and compliance
+
+---
+
+## GitHub Issues for Remaining Work
+
+**Open Issues:**
+- [#67](https://github.com/kmesiab/concept-model-protein-classifier/issues/67) - Implement Atomic Rate Limiting and Quota Enforcement (Story #7)
+- [#68](https://github.com/kmesiab/concept-model-protein-classifier/issues/68) - Add Dedicated /version and /changelog API Endpoints (Story #13)
+- [#69](https://github.com/kmesiab/concept-model-protein-classifier/issues/69) - Build Admin Audit Log Query API (Story #16)
+- [#70](https://github.com/kmesiab/concept-model-protein-classifier/issues/70) - Build Self-Service API Key Management Portal (Story #8)

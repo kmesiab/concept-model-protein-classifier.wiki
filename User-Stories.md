@@ -18,7 +18,9 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ## User Stories (17 Total)
 
-### 1. Submit a Single Protein Sequence for Classification (JSON format)
+**Legend:** ✅ DONE | 🚧 PARTIAL | ❌ TODO
+
+### 1. ✅ Submit a Single Protein Sequence for Classification (JSON format)
 
 **As a** Bioinformatics Researcher  
 **I want to** submit a protein sequence in JSON format via the API  
@@ -34,7 +36,7 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ---
 
-### 2. Submit a Single Protein Sequence for Classification (FASTA format)
+### 2. ✅ Submit a Single Protein Sequence for Classification (FASTA format)
 
 **As a** Developer  
 **I want to** submit sequences using standard FASTA format  
@@ -49,7 +51,7 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ---
 
-### 3. Receive Clear and Actionable Error Messages for Invalid Input
+### 3. ✅ Receive Clear and Actionable Error Messages for Invalid Input
 
 **As a** Developer  
 **I want to** receive clear error messages with specific error codes  
@@ -63,7 +65,7 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ---
 
-### 4. Obtain Prediction Confidence and Biophysical Feature Metadata
+### 4. ✅ Obtain Prediction Confidence and Biophysical Feature Metadata
 
 **As a** Bioinformatics Researcher  
 **I want to** receive confidence scores and biophysical threshold counts  
@@ -77,7 +79,7 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ---
 
-### 5. Access Up-to-Date, Interactive API Documentation
+### 5. ✅ Access Up-to-Date, Interactive API Documentation
 
 **As a** Developer  
 **I want to** access interactive documentation with try-it-out functionality  
@@ -92,7 +94,7 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ---
 
-### 6. Automate Sequence Annotation via API Integration
+### 6. ✅ Automate Sequence Annotation via API Integration
 
 **As a** Bioinformatics Engineer  
 **I want to** programmatically submit sequences from pipelines  
@@ -106,7 +108,7 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ---
 
-### 7. Monitor API Usage and Enforce Quotas
+### 7. 🚧 Monitor API Usage and Enforce Quotas
 
 **As a** Developer  
 **I want** clear messages when I reach usage limits  
@@ -120,9 +122,11 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
   - ERR_RATE_LIMIT_EXCEEDED
 - Atomic enforcement under concurrent requests
 
+**Status:** Free tier quotas defined; atomic enforcement TBD
+
 ---
 
-### 8. Register, Rotate, and Revoke API Keys via Self-Service
+### 8. ❌ Register, Rotate, and Revoke API Keys via Self-Service
 
 **As a** Developer  
 **I want to** securely manage my API keys  
@@ -136,9 +140,11 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 - Revoke keys (deactivate within 5 minutes)
 - HTTPS/TLS 1.3 only
 
+**Status:** Self-service key management not yet built
+
 ---
 
-### 9. Receive Consistent Metadata in Every Prediction Response
+### 9. ✅ Receive Consistent Metadata in Every Prediction Response
 
 **As a** Bioinformatics Researcher  
 **I want** consistent metadata in every response  
@@ -152,7 +158,7 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ---
 
-### 10. Ensure Sequence Privacy and Stateless Processing
+### 10. ✅ Ensure Sequence Privacy and Stateless Processing
 
 **As a** Researcher  
 **I want** assurance that my sequences are not stored  
@@ -167,7 +173,7 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ---
 
-### 11. Receive Fast Predictions at Scale for Large Datasets
+### 11. ✅ Receive Fast Predictions at Scale for Large Datasets
 
 **As a** Platform Developer  
 **I want** high-throughput, low-latency predictions  
@@ -182,7 +188,7 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ---
 
-### 12. Enforce Secure Data Transmission
+### 12. ✅ Enforce Secure Data Transmission
 
 **As a** Developer or Researcher  
 **I want** all communication over encrypted HTTPS  
@@ -196,7 +202,7 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ---
 
-### 13. Reference API Version and Changelog in Responses and Documentation
+### 13. 🚧 Reference API Version and Changelog in Responses and Documentation
 
 **As a** Developer  
 **I want** every response to include API version  
@@ -208,9 +214,11 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 - Dedicated changelog section in documentation
 - Version sync between deployed code and docs (CI/CD enforced)
 
+**Status:** api_version in responses; dedicated `/version` endpoint TBD
+
 ---
 
-### 14. Understand Limitations and Acceptable Use
+### 14. ✅ Understand Limitations and Acceptable Use
 
 **As a** User (researcher or developer)  
 **I want** clear documentation about service limitations  
@@ -225,7 +233,7 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ---
 
-### 15. Integrate Predictions into Downstream Bioinformatics Tools
+### 15. ✅ Integrate Predictions into Downstream Bioinformatics Tools
 
 **As a** Bioinformatics Engineer  
 **I want** easily parseable JSON output  
@@ -240,7 +248,7 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ---
 
-### 16. Audit and Monitor Application Usage
+### 16. 🚧 Audit and Monitor Application Usage
 
 **As a** Product Manager or Team Lead  
 **I want** access to audit logs with usage metadata  
@@ -253,9 +261,11 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 - 30-day retention with automatic deletion
 - Secure access controls (team/org admins only)
 
+**Status:** CloudWatch logs present; admin query API TBD
+
 ---
 
-### 17. Rely on Service Uptime and Robust Error Handling
+### 17. ✅ Rely on Service Uptime and Robust Error Handling
 
 **As a** Developer  
 **I want** high uptime and meaningful error responses  
@@ -273,7 +283,12 @@ The Protein Classifier ML Pipeline is a cloud-based API service designed to rapi
 
 ## Summary
 
-**17 User Stories** covering:
+**Implementation Status:**
+- ✅ **13 DONE** - Fully implemented
+- 🚧 **3 PARTIAL** - Partially implemented (quotas, versioning endpoints, audit query API)
+- ❌ **1 TODO** - Self-service API key management
+
+**Covers:**
 - API input/output (JSON, FASTA)
 - Error handling and validation
 - Security and privacy

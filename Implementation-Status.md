@@ -142,6 +142,20 @@ This document maps the User Stories and Technical Plan to the actual implementat
 
 ---
 
+## GitHub Issues for Remaining Work
+
+The following GitHub Issues track remaining work for PARTIAL and TODO items:
+
+**🚧 Partially Implemented:**
+- [#67](https://github.com/kmesiab/concept-model-protein-classifier/issues/67) - Implement Atomic Rate Limiting and Quota Enforcement (Story #7: Monitor API Usage & Enforce Quotas)
+- [#68](https://github.com/kmesiab/concept-model-protein-classifier/issues/68) - Add Dedicated /version and /changelog API Endpoints (Story #13: Reference API Version & Changelog)
+- [#69](https://github.com/kmesiab/concept-model-protein-classifier/issues/69) - Build Admin Audit Log Query API (Story #16: Audit & Monitor Application Usage)
+
+**❌ Not Yet Implemented:**
+- [#70](https://github.com/kmesiab/concept-model-protein-classifier/issues/70) - Build Self-Service API Key Management Portal (Story #8: Register, Rotate, Revoke API Keys)
+
+
+
 ## Next Steps
 
 1. **High Priority**
